@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="lt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skaitmeninio saugumo viktorina</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <div id="quiz-container">
+            <!-- Welcome Screen -->
+            <div id="welcome-screen" class="screen active">
+                <div class="welcome-content">
+                    <h2>Labas! Pasiruošęs išbandyti savo žinias apie saugumą internete?</h2>
+                    <p>Šis trumpas, interaktyvus testas padės tau patikrinti, kaip gerai išmanai skaitmeninę higieną ir
+                        asmeninę erdvę internete. Atsakyk į 5 klausimus, kurių kiekvienas turi kelis atsakymų variantus,
+                        bet vieną teisingą atsakymą.</p>
+
+                    <p>Po kiekvieno atsakymo gausi trumpą paaiškinimą, kodėl tavo pasirinkimas buvo teisingas ar
+                        klaidingas. Pabaigoje pamatysi galutinį balą ir trumpą apibendrinimą.
+                    </p>
+                    <button id="start-btn" class="btn btn-primary">Pradėti testą</button>
+                </div>
+            </div>
+
+            <!-- Quiz Screen -->
+            <div id="quiz-screen" class="screen">
+                <div class="question-counter">
+                    <span id="current-question">1</span> iš <span id="total-questions">5</span>
+                </div>
+
+                <div class="question-container">
+                    <h2 id="question-text"></h2>
+                    <div id="options-container" class="options"></div>
+                </div>
+
+                <div class="feedback-container" id="feedback-container">
+                    <div id="feedback-text"></div>
+                    <button id="next-btn" class="btn btn-secondary">Kitas klausimas</button>
+                </div>
+            </div>
+
+            <!-- Results Screen -->
+            <div id="results-screen" class="screen">
+                <div class="results-content">
+                    <div class="score-display">
+                        <div class="score-circle">
+                            <span id="final-score">0</span>
+                            <span class="score-total">/5</span>
+                        </div>
+                        <p id="score-message"></p>
+                    </div>
+                    <button id="restart-btn" class="btn btn-primary">Kartoti viktoriną</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
